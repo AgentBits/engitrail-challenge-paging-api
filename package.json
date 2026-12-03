@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "EngiTrail practice challenge: cursor paging for a REST list endpoint.",
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=20"
