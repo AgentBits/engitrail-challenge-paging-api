@@ -15,8 +15,8 @@ notes and a problem for ten thousand: slow responses, big payloads, and clients 
   `id`, highest first (`newestFirst` in `src/notes.ts`).
 - `limit` is optional: default 20, at most 100. A `limit` that isn't a whole number from 1 to 100
   answers `400` with `{ "error": "INVALID_LIMIT" }`.
-- The cursor is opaque to the client: a string it passes back unchanged. A cursor the server
-  didn't make answers `400` with `{ "error": "INVALID_CURSOR" }`.
+- The cursor is opaque to the client: a string it passes back unchanged. A cursor that can't be
+  read answers `400` with `{ "error": "INVALID_CURSOR" }`. It doesn't need a signature.
 - Paging must stay correct while notes are added or removed between requests: no note is shown
   twice and no older note is skipped. (Think about why `offset` paging fails this.)
 - No new dependencies; keep the exported names and types unchanged.
